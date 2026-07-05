@@ -1,4 +1,4 @@
-#===============================================================================================================
+﻿#===============================================================================================================
 # NeverSink's Indepth Loot Filter - for Path of Exile 2
 #===============================================================================================================
 # VERSION:  0.10.0.2026.149.17
@@ -68,7 +68,7 @@ Show
     SetFontSize 45
     CustomAlertSound "sounds/b1.mp3" 150
     MinimapIcon 2 Orange Diamond
-    PlayEffect White 1
+    PlayEffect White 
 
 Show
     Rarity Normal
@@ -80,7 +80,7 @@ Show
     SetFontSize 45
     CustomAlertSound "sounds/b1.mp3" 150
     MinimapIcon 2 Orange Diamond
-    PlayEffect White 1
+    PlayEffect White 
 
 Show 
     Rarity Rare

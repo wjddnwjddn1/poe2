@@ -68,7 +68,7 @@ Show
     SetFontSize 45
     CustomAlertSound "sounds/b1.mp3" 150
     MinimapIcon 2 Orange Diamond
-    PlayEffect White 1
+    PlayEffect White
 
 Show
     Rarity Normal
@@ -80,7 +80,7 @@ Show
     SetFontSize 45
     CustomAlertSound "sounds/b1.mp3" 150
     MinimapIcon 2 Orange Diamond
-    PlayEffect White 1
+    PlayEffect White
 
 Show 
     Rarity Rare
@@ -103,352 +103,183 @@ Show
 
 
 
-# GERSON 귀찮: Hide price-table items whose stacked value is below 5 exalted, based on /poe2/price data 2026-06-20T09:13:04.330Z.
-# Updated for 거슨필터 - 귀찮 on 2026-06-20. Original 거슨필터.filter is unchanged.
-# Price basis: 신성한 오브 224.4엑 · 2026-06-20T18:10:40
-# Hidden price rows: 244. StackSize limits keep stacks visible once their total value reaches 5ex.
+# GERSON 귀찮: Hide price-table items whose stacked value is below 5 exalted, based on /poe2/price data 2026-07-06T01:52:47.
+# Updated for 거슨필터 - 귀찮 on 2026-07-06. Useful currency exceptions are kept visible even if cheap.
+# Price basis: 신성한 오브 730.5엑 · 2026-07-06T01:52:47
+# Hidden price rows: 127. StackSize limits keep stacks visible once their total value reaches 5ex.
 Hide
     StackSize <= 1
-    BaseType == "Ancient Liquid Despair" "Ancient Rune of Detonation" "Ancient Rune of Retaliation" "Ancient Rune of Shattering" "Ancient Rune of Splinters" "Ancient Rune of the Horde" "Betrayal of Aldur" "Body Rune"
+    BaseType == "Greater Vision Rune" "Liquid Envy" "Omen of Dextral Necromancy" "Primate Idol" "Uromoti's Soul Core of Attenuation" "Greater Resolve Rune" "Omen of Refreshment" "Lesser Essence of the Body"
     SetFontSize 18
     SetBackgroundColor 20 20 0 0
 
 Hide
     StackSize <= 1
-    BaseType == "Charging Rune" "Chayula's Catalyst" "Courtesan Mannan's Rune of Cruelty" "Crackling Flux" "Daresso's Passion" "Essence of Flames" "Essence of Insanity" "Essence of Sorcery"
+    BaseType == "Citaqualotl's Soul Core of Foulness" "Greater Essence of Insulation" "Tacati's Ire" "Greater Essence of Ruin" "Cholotl's Soul Core of War" "Greater Essence of Thawing" "Greater Essence of Enhancement" "Lesser Essence of Alacrity"
     SetFontSize 18
     SetBackgroundColor 20 20 0 0
 
 Hide
     StackSize <= 1
-    BaseType == "Exceptional Verisium" "Expansive Alloy" "Farrul's Rune of the Hunt" "Gnawed Jawbone" "Greater Essence of Haste" "Greater Essence of Ruin" "Greater Essence of Seeking" "Greater Exalted Orb"
+    BaseType == "Ancient Liquid Despair" "Greater Regal Orb" "Uncut Skill Gem (Level 18)" "Uncut Skill Gem (Level 6)" "Ancient Rune of Decay" "Uncut Skill Gem (Level 14)" "Warding Rune of Armature" "Glassblower's Bauble"
     SetFontSize 18
     SetBackgroundColor 20 20 0 0
 
 Hide
     StackSize <= 1
-    BaseType == "Greater Rune of Nobility" "Idol of Egrin" "Idol of the Martyr" "Iron Rune" "Kulemak's Dominion" "Lady Hestra's Rune of Winter" "Lesser Essence of Enhancement" "Lesser Essence of Grounding"
+    BaseType == "Uncut Skill Gem (Level 17)" "Rune of Consistency" "Exceptional Verisium" "Omen of Sinistral Necromancy" "Greater Essence of Ice" "Ward Rune" "Ancient Liquid Paranoia" "Greater Jeweller's Orb"
     SetFontSize 18
     SetBackgroundColor 20 20 0 0
 
 Hide
     StackSize <= 1
-    BaseType == "Lesser Essence of Insulation" "Lesser Essence of Seeking" "Lesser Essence of Thawing" "Lesser Essence of the Body" "Lesser Essence of the Infinite" "Neural Catalyst" "Omen of Catalysing Exaltation" "Omen of Greater Exaltation"
-    SetFontSize 18
-    SetBackgroundColor 20 20 0 0
-
-Hide
-    StackSize <= 1
-    BaseType == "Omen of Resurgence" "Omen of Sinistral Exaltation" "Omen of the Ancients" "Perfect Essence of Grounding" "Perfect Essence of Sorcery" "Resolve Rune" "Romira's Requital" "Rune of Accumulation"
-    SetFontSize 18
-    SetBackgroundColor 20 20 0 0
-
-Hide
-    StackSize <= 1
-    BaseType == "Rune of Consistency" "Rune of the Hunt" "Rune of Vitality" "Runic Alloy" "Saqawal's Rune of Erosion" "Snake Idol" "Storm Rune" "Swift Alloy"
-    SetFontSize 18
-    SetBackgroundColor 20 20 0 0
-
-Hide
-    StackSize <= 1
-    BaseType == "Thane Girt's Rune of Wildness" "Thaumaturgic Flux (Level 12)" "Tul's Avalanche" "Twilight Reliquary Key" "Uncut Skill Gem (Level 12)" "Uncut Skill Gem (Level 19)" "Uncut Skill Gem (Level 3)" "Uncut Skill Gem (Level 9)"
-    SetFontSize 18
-    SetBackgroundColor 20 20 0 0
-
-Hide
-    StackSize <= 1
-    BaseType == "Vaal Arcanist's Infuser" "Vaal Orb" "Varashta's Blessing" "Venerable Starlit Ore" "Vilenta's Propulsion" "Warding Rune of Disintegration" "Wolf Idol" "Xibaqua's Rending"
+    BaseType == "Essence of Haste" "Essence of Thawing" "Warding Rune of Bodyguards" "Greater Essence of Haste" "Greater Essence of Abrasion" "Uncut Support Gem (Level 1)" "Artificer's Orb"
     SetFontSize 18
     SetBackgroundColor 20 20 0 0
 
 Hide
     StackSize <= 2
-    BaseType == "Adaptive Catalyst" "Ancient Liquid Paranoia" "Ancient Rune of Animosity" "Ancient Rune of Dueling" "Ancient Rune of Witchcraft" "Arjun's Medal" "Carapace Catalyst" "Cyclonic Alloy"
+    BaseType == "Omen of Gambling" "Ancient Rune of Retaliation" "Liquid Paranoia" "Preserved Jawbone" "Armourer's Scrap" "Omen of the Liege" "Liquid Disgust" "Idol of Silk"
     SetFontSize 18
     SetBackgroundColor 20 20 0 0
 
 Hide
     StackSize <= 2
-    BaseType == "Essence of Thawing" "Essence of the Body" "Flesh Catalyst" "Glacial Rune" "Gnawed Collarbone" "Greater Essence of Enhancement" "Greater Essence of Flames" "Greater Essence of Sorcery"
-    SetFontSize 18
-    SetBackgroundColor 20 20 0 0
-
-Hide
-    StackSize <= 2
-    BaseType == "Greater Iron Rune" "Greater Robust Rune" "Idol of Alira" "Idol of Greust" "Idol of Maxarius" "Lesser Essence of Sorcery" "Omen of Dextral Exaltation" "Perfect Essence of Alacrity"
-    SetFontSize 18
-    SetBackgroundColor 20 20 0 0
-
-Hide
-    StackSize <= 2
-    BaseType == "Perfect Essence of Electricity" "Perfect Essence of Enhancement" "Perfect Essence of Flames" "Perfect Essence of Ice" "Perfect Essence of Seeking" "Potent Liquid Melancholy" "Uncut Skill Gem (Level 10)" "Uncut Skill Gem (Level 13)"
-    SetFontSize 18
-    SetBackgroundColor 20 20 0 0
-
-Hide
-    StackSize <= 2
-    BaseType == "Uncut Skill Gem (Level 4)" "Uncut Support Gem (Level 5)" "Uul-Netol's Catalyst" "Ward Rune" "Warding Rune of Armature" "Warding Rune of Hollowing" "Warding Rune of Nourishment"
+    BaseType == "Rebirth Rune" "Ancient Rune of Detonation" "Perfect Essence of Alacrity" "Greater Essence of Sorcery" "Essence of Alacrity" "Lesser Rebirth Rune"
     SetFontSize 18
     SetBackgroundColor 20 20 0 0
 
 Hide
     StackSize <= 3
-    BaseType == "Arcanist's Etcher" "Boar Idol" "Desert Rune" "Essence of Command" "Gemcutter's Prism" "Greater Essence of Electricity" "Greater Regal Orb" "Greater Storm Rune"
-    SetFontSize 18
-    SetBackgroundColor 20 20 0 0
-
-Hide
-    StackSize <= 3
-    BaseType == "Idol of Yeena" "Lesser Inspiration Rune" "Liquid Disgust" "Omen of Dextral Necromancy" "Omen of Sinistral Necromancy" "Omen of the Sovereign" "Passion of Aldur" "Perfect Essence of Abrasion"
-    SetFontSize 18
-    SetBackgroundColor 20 20 0 0
-
-Hide
-    StackSize <= 3
-    BaseType == "Perfect Essence of the Mind" "Primate Idol" "Simulacrum Splinter" "Tasalio's Rhythm" "Uncut Skill Gem (Level 15)"
+    BaseType == "Lady Hestra's Rune of Winter" "Diluted Liquid Guilt" "Greater Desert Rune" "Lesser Essence of Seeking" "Blacksmith's Whetstone" "Omen of Putrefaction" "Ancient Liquid Disgust"
     SetFontSize 18
     SetBackgroundColor 20 20 0 0
 
 Hide
     StackSize <= 4
-    BaseType == "Adept Rune" "Ancient Rune of Discovery" "Cirel's Cultivation" "Essence of Battle" "Essence of Ice" "Exalted Orb" "Greater Jeweller's Orb" "Greater Mind Rune"
+    BaseType == "Greater Inspiration Rune" "Snake Idol" "Preserved Rib" "Essence of Flames" "Greater Essence of Electricity" "Ancient Rune of Animosity" "Ancient Rune of Discovery" "Ancient Rune of the Horde"
     SetFontSize 18
     SetBackgroundColor 20 20 0 0
 
 Hide
     StackSize <= 4
-    BaseType == "Greater Stone Rune" "Idol of Kraityn" "Idol of Silk" "Lesser Adept Rune" "Lesser Essence of Battle" "Lesser Essence of the Mind" "Lesser Resolve Rune" "Lesser Ward Rune"
+    BaseType == "Cirel's Cultivation" "Essence of Battle" "Essence of Command" "Essence of the Mind" "Greater Adept Rune" "Guatelitzi's Ablation" "Lesser Essence of Electricity" "Lesser Essence of Haste"
     SetFontSize 18
     SetBackgroundColor 20 20 0 0
 
 Hide
     StackSize <= 4
-    BaseType == "Rune of Confrontation" "Uncut Skill Gem (Level 18)" "Uncut Skill Gem (Level 6)" "Uncut Support Gem (Level 1)" "Vorana's Crest of the Scythe" "Vruun's Aftermath" "Warding Rune of Courage" "Warding Rune of Protection"
+    BaseType == "Lesser Mind Rune" "Lesser Stone Rune" "Regal Shard" "Rune of Vital Flame" "Stone Rune" "Varashta's Blessing" "Warding Rune of Courage" "Warding Rune of Obsession"
     SetFontSize 18
     SetBackgroundColor 20 20 0 0
 
 Hide
     StackSize <= 4
-    BaseType == "Warding Rune of Salvaging" "Warding Rune of Symbiosis"
+    BaseType == "Warding Rune of Symbiosis"
     SetFontSize 18
     SetBackgroundColor 20 20 0 0
 
 Hide
     StackSize <= 5
-    BaseType == "Artificer's Orb" "Artificer's Shard" "Bear Idol" "Glassblower's Bauble" "Greater Essence of Insulation" "Lesser Iron Rune" "Lesser Storm Rune" "Ox Idol"
-    SetFontSize 18
-    SetBackgroundColor 20 20 0 0
-
-Hide
-    StackSize <= 5
-    BaseType == "Perfect Essence of Insulation" "Uncut Skill Gem (Level 14)"
+    BaseType == "Greater Essence of the Infinite" "Thane Myrk's Rune of Summer" "Greater Glacial Rune" "Orb of Augmentation" "Bhatair's Vengeance" "Lesser Vision Rune" "Greater Rebirth Rune"
     SetFontSize 18
     SetBackgroundColor 20 20 0 0
 
 Hide
     StackSize <= 6
-    BaseType == "Ancient Liquid Disgust" "Arakaali's Lust" "Armourer's Scrap" "Greater Adept Rune" "Greater Essence of Command" "Greater Essence of Thawing" "Omen of Putrefaction" "Orb of Alchemy"
-    SetFontSize 18
-    SetBackgroundColor 20 20 0 0
-
-Hide
-    StackSize <= 6
-    BaseType == "Uncut Skill Gem (Level 16)" "Uncut Skill Gem (Level 17)" "Uncut Support Gem (Level 2)"
+    BaseType == "Diluted Liquid Ire" "Diluted Liquid Greed" "Boar Idol" "Lesser Essence of Insulation" "Rune of Confrontation" "Perfect Essence of the Body" "Perfect Essence of Command" "Chance Shard"
     SetFontSize 18
     SetBackgroundColor 20 20 0 0
 
 Hide
     StackSize <= 7
-    BaseType == "Ancient Rune of Prowess" "Chance Shard" "Greater Body Rune" "Greater Essence of Abrasion" "Greater Essence of Grounding" "Lesser Jeweller's Orb" "Preserved Jawbone" "Regal Orb"
-    SetFontSize 18
-    SetBackgroundColor 20 20 0 0
-
-Hide
-    StackSize <= 7
-    BaseType == "Tawhoa's Tending"
+    BaseType == "Wolf Idol" "Orb of Transmutation" "Warding Rune of Desperation" "Greater Orb of Transmutation"
     SetFontSize 18
     SetBackgroundColor 20 20 0 0
 
 Hide
     StackSize <= 8
-    BaseType == "Gnawed Rib" "Omen of Gambling" "Tacati's Ire"
+    BaseType == "Greater Essence of Alacrity"
     SetFontSize 18
     SetBackgroundColor 20 20 0 0
 
 Hide
     StackSize <= 9
-    BaseType == "Essence of Insulation" "Greater Resolve Rune" "Lesser Glacial Rune" "Medved's Crest of the Circle" "Rune of Vital Flame" "Stone Rune" "Warding Rune of Desperation"
-    SetFontSize 18
-    SetBackgroundColor 20 20 0 0
-
-Hide
-    StackSize <= 10
-    BaseType == "Blacksmith's Whetstone" "Liquid Paranoia" "Preserved Rib"
-    SetFontSize 18
-    SetBackgroundColor 20 20 0 0
-
-Hide
-    StackSize <= 11
-    BaseType == "Greater Glacial Rune"
-    SetFontSize 18
-    SetBackgroundColor 20 20 0 0
-
-Hide
-    StackSize <= 12
-    BaseType == "Lesser Body Rune" "Liquid Envy" "Perfect Essence of Ruin"
+    BaseType == "Stag Idol" "Greater Orb of Augmentation" "Cat Idol" "Greater Essence of Flames" "Greater Essence of the Body" "Lesser Essence of the Mind" "Perfect Essence of Insulation" "Warding Rune of Salvaging"
     SetFontSize 18
     SetBackgroundColor 20 20 0 0
 
 Hide
     StackSize <= 13
-    BaseType == "Perfect Essence of the Body" "Stag Idol"
-    SetFontSize 18
-    SetBackgroundColor 20 20 0 0
-
-Hide
-    StackSize <= 14
-    BaseType == "Greater Essence of Alacrity" "Owl Idol"
-    SetFontSize 18
-    SetBackgroundColor 20 20 0 0
-
-Hide
-    StackSize <= 15
-    BaseType == "Mind Rune" "Omen of Refreshment"
-    SetFontSize 18
-    SetBackgroundColor 20 20 0 0
-
-Hide
-    StackSize <= 17
-    BaseType == "Diluted Liquid Greed" "Greater Desert Rune" "Greater Essence of the Infinite" "Greater Inspiration Rune"
-    SetFontSize 18
-    SetBackgroundColor 20 20 0 0
-
-Hide
-    StackSize <= 19
-    BaseType == "Greater Essence of Battle" "Greater Essence of Ice" "Greater Orb of Augmentation"
-    SetFontSize 18
-    SetBackgroundColor 20 20 0 0
-
-Hide
-    StackSize <= 20
-    BaseType == "Diluted Liquid Guilt" "Greater Orb of Transmutation"
-    SetFontSize 18
-    SetBackgroundColor 20 20 0 0
-
-Hide
-    StackSize <= 22
-    BaseType == "Cat Idol" "Greater Vision Rune" "Vaal Siphoner"
-    SetFontSize 18
-    SetBackgroundColor 20 20 0 0
-
-Hide
-    StackSize <= 24
-    BaseType == "Greater Essence of the Body" "Lesser Stone Rune" "Vision Rune"
-    SetFontSize 18
-    SetBackgroundColor 20 20 0 0
-
-Hide
-    StackSize <= 25
-    BaseType == "Lesser Desert Rune"
-    SetFontSize 18
-    SetBackgroundColor 20 20 0 0
-
-Hide
-    StackSize <= 26
     BaseType == "Ancient Liquid Envy"
     SetFontSize 18
     SetBackgroundColor 20 20 0 0
 
 Hide
-    StackSize <= 29
-    BaseType == "Orb of Augmentation"
-    SetFontSize 18
-    SetBackgroundColor 20 20 0 0
-
-Hide
-    StackSize <= 31
-    BaseType == "Ancient Diluted Liquid Greed"
-    SetFontSize 18
-    SetBackgroundColor 20 20 0 0
-
-Hide
-    StackSize <= 35
-    BaseType == "Greater Rebirth Rune"
-    SetFontSize 18
-    SetBackgroundColor 20 20 0 0
-
-Hide
-    StackSize <= 36
+    StackSize <= 15
     BaseType == "Breach Splinter"
     SetFontSize 18
     SetBackgroundColor 20 20 0 0
 
 Hide
-    StackSize <= 45
-    BaseType == "Transmutation Shard"
+    StackSize <= 16
+    BaseType == "Vorana's Crest of the Scythe" "Medved's Crest of the Circle"
     SetFontSize 18
     SetBackgroundColor 20 20 0 0
 
 Hide
-    StackSize <= 59
-    BaseType == "Diluted Liquid Ire"
+    StackSize <= 29
+    BaseType == "Artificer's Shard"
     SetFontSize 18
     SetBackgroundColor 20 20 0 0
 
 Hide
-    StackSize <= 60
-    BaseType == "Lesser Mind Rune" "Regal Shard"
-    SetFontSize 18
-    SetBackgroundColor 20 20 0 0
-
-Hide
-    StackSize <= 61
-    BaseType == "Orb of Transmutation"
-    SetFontSize 18
-    SetBackgroundColor 20 20 0 0
-
-Hide
-    StackSize <= 79
-    BaseType == "Lesser Vision Rune"
-    SetFontSize 18
-    SetBackgroundColor 20 20 0 0
-
-Hide
-    StackSize <= 85
-    BaseType == "Ancient Diluted Liquid Guilt"
-    SetFontSize 18
-    SetBackgroundColor 20 20 0 0
-
-Hide
-    StackSize <= 90
-    BaseType == "Omen of the Liege"
-    SetFontSize 18
-    SetBackgroundColor 20 20 0 0
-
-Hide
-    StackSize <= 132
+    StackSize <= 37
     BaseType == "Greater Essence of the Mind"
     SetFontSize 18
     SetBackgroundColor 20 20 0 0
 
 Hide
-    StackSize <= 240
-    BaseType == "Ancient Diluted Liquid Ire"
+    StackSize <= 49
+    BaseType == "Greater Stone Rune"
     SetFontSize 18
     SetBackgroundColor 20 20 0 0
 
 Hide
-    StackSize <= 276
+    StackSize <= 53
+    BaseType == "Ancient Diluted Liquid Greed" "Greater Essence of Battle"
+    SetFontSize 18
+    SetBackgroundColor 20 20 0 0
+
+Hide
+    StackSize <= 72
     BaseType == "Scroll of Wisdom"
     SetFontSize 18
     SetBackgroundColor 20 20 0 0
 
 Hide
-    StackSize <= 5555
+    StackSize <= 73
     BaseType == "Verisium"
     SetFontSize 18
     SetBackgroundColor 20 20 0 0
 
+Hide
+    StackSize <= 109
+    BaseType == "Ancient Diluted Liquid Ire"
+    SetFontSize 18
+    SetBackgroundColor 20 20 0 0
+
+Hide
+    StackSize <= 134
+    BaseType == "Lesser Jeweller's Orb"
+    SetFontSize 18
+    SetBackgroundColor 20 20 0 0
+
+Hide
+    StackSize <= 179
+    BaseType == "Ancient Diluted Liquid Guilt"
+    SetFontSize 18
+    SetBackgroundColor 20 20 0 0
 # GERSON: Hide rare gear/jewellery below unidentified tier 4 in all areas - 2026-06-25.
 Hide
     Rarity Rare
