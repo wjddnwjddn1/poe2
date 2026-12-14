@@ -58,9 +58,34 @@
 # GERSON LEGACY SOUND OVERRIDES - restored from old 거슨필터
 #===============================================================================================================
 
+# GERSON: Keep jewels visible regardless of area level or equipment tier.
+Show
+    Class == "Jewels"
+    Rarity <= Magic
+    SetFontSize 35
+    SetBorderColor 0 0 0 0
+    SetBackgroundColor 0 0 0 170
+    DisableDropSound True
+    PlayAlertSound None
+    PlayAlertSoundPositional None
+    CustomAlertSound "None"
+    PlayEffect None
+    MinimapIcon -1
+
+Show
+    Class == "Jewels"
+    Rarity Rare
+    SetTextColor 0 240 190
+    SetBorderColor 0 240 190
+    SetBackgroundColor 0 0 0
+    SetFontSize 40
+    MinimapIcon 0 Cyan Triangle
+    PlayEffect Cyan
+    CustomAlertSound "sounds/j1.wav" 150
+
 # Quiet normal and magic equipment; leave currency, gems and quest items alone.
 Show
-    Class == "Amulets" "Belts" "Body Armours" "Boots" "Bows" "Bucklers" "Charms" "Crest Shields" "Crossbows" "Daggers" "Foci" "Gloves" "Helmets" "Life Flasks" "Mana Flasks" "One Hand Maces" "One Hand Swords" "Quarterstaves" "Quivers" "Rings" "Sceptres" "Spears" "Staves" "Talismans" "Targes" "Tower Shields" "Traps" "Two Hand Maces" "Two Hand Swords" "Wands" "Jewels"
+    Class == "Amulets" "Belts" "Body Armours" "Boots" "Bows" "Bucklers" "Charms" "Crest Shields" "Crossbows" "Daggers" "Foci" "Gloves" "Helmets" "Life Flasks" "Mana Flasks" "One Hand Maces" "One Hand Swords" "Quarterstaves" "Quivers" "Rings" "Sceptres" "Spears" "Staves" "Talismans" "Targes" "Tower Shields" "Traps" "Two Hand Maces" "Two Hand Swords" "Wands"
     Rarity <= Magic
     SetFontSize 26
     SetBorderColor 0 0 0 0
@@ -310,7 +335,7 @@ Show
 Hide
     Rarity Rare
     AreaLevel >= 79
-    Class == "Amulets" "Belts" "Body Armours" "Boots" "Bows" "Bucklers" "Charms" "Crossbows" "Foci" "Gloves" "Helmets" "Jewels" "Life Flasks" "Mana Flasks" "One Hand Maces" "Quarterstaves" "Quivers" "Rings" "Sceptres" "Tower Shields" "Crest Shields" "Targes" "Spears" "Staves" "Talismans" "Two Hand Maces" "Wands"
+    Class == "Amulets" "Belts" "Body Armours" "Boots" "Bows" "Bucklers" "Charms" "Crossbows" "Foci" "Gloves" "Helmets" "Life Flasks" "Mana Flasks" "One Hand Maces" "Quarterstaves" "Quivers" "Rings" "Sceptres" "Tower Shields" "Crest Shields" "Targes" "Spears" "Staves" "Talismans" "Two Hand Maces" "Wands"
     SetFontSize 18
     SetBackgroundColor 20 20 0 0
 
@@ -318,7 +343,7 @@ Hide
 Hide
     Rarity Magic
     AreaLevel >= 79
-    Class == "Amulets" "Belts" "Body Armours" "Boots" "Bows" "Bucklers" "Charms" "Crossbows" "Foci" "Gloves" "Helmets" "Jewels" "Life Flasks" "Mana Flasks" "One Hand Maces" "Quarterstaves" "Quivers" "Rings" "Sceptres" "Tower Shields" "Crest Shields" "Targes" "Spears" "Staves" "Talismans" "Two Hand Maces" "Wands"
+    Class == "Amulets" "Belts" "Body Armours" "Boots" "Bows" "Bucklers" "Charms" "Crossbows" "Foci" "Gloves" "Helmets" "Life Flasks" "Mana Flasks" "One Hand Maces" "Quarterstaves" "Quivers" "Rings" "Sceptres" "Tower Shields" "Crest Shields" "Targes" "Spears" "Staves" "Talismans" "Two Hand Maces" "Wands"
     SetFontSize 18
     SetBackgroundColor 20 20 0 0
 
@@ -6684,7 +6709,7 @@ Show # %D5 $type->leveling->firstlevelsnormal $tier->any !gear_unstyled
 #	DisableDropSound True
 
 Hide # $type->hidelayer $tier->final
-	Class == "Amulets" "Belts" "Body Armours" "Boots" "Bows" "Bucklers" "Charms" "Crossbows" "Foci" "Gloves" "Helmets" "Jewels" "Life Flasks" "Mana Flasks" "One Hand Maces" "Quarterstaves" "Quivers" "Rings" "Sceptres" "Tower Shields" "Crest Shields" "Targes" "Spears" "Staves" "Talismans" "Two Hand Maces" "Wands"
+	Class == "Amulets" "Belts" "Body Armours" "Boots" "Bows" "Bucklers" "Charms" "Crossbows" "Foci" "Gloves" "Helmets" "Life Flasks" "Mana Flasks" "One Hand Maces" "Quarterstaves" "Quivers" "Rings" "Sceptres" "Tower Shields" "Crest Shields" "Targes" "Spears" "Staves" "Talismans" "Two Hand Maces" "Wands"
 	SetFontSize 18
 	SetBorderColor 0 0 0 0
 	SetBackgroundColor 20 20 0 0
