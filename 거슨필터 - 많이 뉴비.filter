@@ -138,19 +138,40 @@ Show
     PlayEffect None
     MinimapIcon -1
 
-# GERSON: 1.0 community watchlist (not a confirmed market price tier).
-# Hiltless, Constricting Command, Oro's Sacrifice, Hand of Weeping Black, The Watcher in the Dark.
+# GERSON 1.0.0c | Scout Conquerors 2026-12-18 | shared unique bases
 Show
     Rarity Unique
-    BaseType == "Arced Blade" "Viper Cap" "Twilight Longsword" "Rattling Sceptre" "Rotwood Oar"
+    BaseType == "Rattling Sceptre" "Arced Blade"
+    SetFontSize 35
+    SetTextColor 175 96 37 255
+    SetBorderColor 130 78 40 200
+    SetBackgroundColor 0 0 0 210
+    DisableDropSound True
+    PlayAlertSound None
+    CustomAlertSound "None"
+    PlayEffect None
+    MinimapIcon -1
+
+Show
+    Rarity Unique
+    BaseType == "Rotwood Oar"
+    SetFontSize 42
+    SetTextColor 255 245 210 255
+    SetBorderColor 220 170 90 255
+    SetBackgroundColor 48 34 12 225
+    CustomAlertSound "sounds/b1.mp3" 90
+    MinimapIcon 2 Yellow Circle
+
+Show
+    Rarity Unique
+    BaseType == "Viper Cap" "Twilight Longsword"
     SetFontSize 45
     SetTextColor 255 255 255 255
-    SetBorderColor 255 0 0 255
-    SetBackgroundColor 80 0 0 255
-    PlayAlertSound 6 300
-    CustomAlertSound "sounds/u1.mp3" 300
-    PlayEffect Red
-    MinimapIcon 0 Red Star
+    SetBorderColor 255 210 80 255
+    SetBackgroundColor 70 42 10 235
+    CustomAlertSound "sounds/b1.mp3" 150
+    PlayEffect Yellow
+    MinimapIcon 1 Yellow Circle
 
 # GERSON: Hyrri's Ire uses Adorned Coat in the 1.0 item data.
 Show
@@ -158,18 +179,28 @@ Show
     BaseType == "Adorned Coat"
     SetFontSize 45
     SetTextColor 255 255 255 255
-    SetBorderColor 255 0 0 255
-    SetBackgroundColor 80 0 0 255
-    PlayAlertSound 6 300
-    CustomAlertSound "sounds/u1.mp3" 300
-    PlayEffect Red
-    MinimapIcon 0 Red Star
+    SetBorderColor 255 210 80 255
+    SetBackgroundColor 70 42 10 235
+    CustomAlertSound "sounds/b1.mp3" 150
+    PlayEffect Yellow
+    MinimapIcon 1 Yellow Circle
 
-# GERSON SCOUT 2026-12-15 | Conquerors of Wraeclast | 04:00 KST | Divine 149.74 ex
-# Direct exalted trades, 10+ units. Keep dedicated sounds, unique watchlists and unpriced items.
+# GERSON SCOUT 2026-12-18 | Conquerors of Wraeclast | 23:27 KST | Divine 274.50 ex
+# PoE2Scout conquerors CurrentPrice in exalted orbs.
 # Divine+
 Show
-    BaseType == "Ancient Jawbone" "Concentrated Liquid Fear" "Doedre's Undoing" "Idol of Ralakesh" "Kulemak's Invitation" "Omen of Abyssal Echoes" "Omen of Light" "Soul Core of Azcapa"
+    BaseType == "Ancient Jawbone" "Ancient Rib" "Astrid's Creativity" "Idol of Eeshta" "Idol of Ralakesh" "Idol of Sirrius" "Kulemak's Invitation" "Medved's Felling" "Omen of Abyssal Echoes" "Omen of Light" "Perfect Chaos Orb" "Perfect Exalted Orb"
+    SetFontSize 45
+    SetTextColor 255 255 255 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 80 0 0 255
+    CustomAlertSound "sounds/u1.mp3" 300
+    PlayEffect Red
+    MinimapIcon 0 Red Circle
+
+# Divine+
+Show
+    BaseType == "Soul Core of Azcapa" "Vaal Cultivation Orb"
     SetFontSize 45
     SetTextColor 255 255 255 255
     SetBorderColor 255 0 0 255
@@ -180,7 +211,7 @@ Show
 
 # 10 ex to Divine
 Show
-    BaseType == "Ancient Rib" "Astrid's Creativity" "Blazing Flux" "Celestial Alloy" "Chilling Flux" "Countess Seske's Rune of Archery" "Cowardly Fate" "Crackling Flux" "Crystallised Corruption" "Deadly Fate" "Dominus' Grasp" "Essence of Abrasion"
+    BaseType == "Blazing Flux" "Celestial Alloy" "Chilling Flux" "Concentrated Liquid Fear" "Countess Seske's Rune of Archery" "Cowardly Fate" "Crackling Flux" "Crystallised Corruption" "Deadly Fate" "Doedre's Undoing" "Dominus' Grasp" "Essence of Abrasion"
     SetFontSize 45
     SetTextColor 255 255 255 255
     SetBorderColor 255 210 80 255
@@ -191,7 +222,7 @@ Show
 
 # 10 ex to Divine
 Show
-    BaseType == "Farrul's Rune of the Chase" "Greater Chaos Orb" "Greater Essence of Opulence" "Greater Exalted Orb" "Greater Iron Rune" "Hedgewitch Assandra's Rune of Wisdom" "Idol of Eeshta" "Idol of Egrin" "Idol of Maxarius" "Idol of Sirrius" "Idol of Thruldana" "Iron Rune"
+    BaseType == "Essence of Haste" "Farrul's Rune of the Chase" "Fenumus' Rune of Agony" "Fenumus' Rune of Draining" "Greater Chaos Orb" "Greater Essence of Haste" "Greater Essence of Opulence" "Greater Essence of Ruin" "Greater Exalted Orb" "Hedgewitch Assandra's Rune of Wisdom" "Idol of Egrin" "Idol of Maxarius"
     SetFontSize 45
     SetTextColor 255 255 255 255
     SetBorderColor 255 210 80 255
@@ -202,7 +233,7 @@ Show
 
 # 10 ex to Divine
 Show
-    BaseType == "Liquid Despair" "Liquid Disgust" "Liquid Paranoia" "Medved's Felling" "Omen of Catalysing Exaltation" "Omen of Dextral Exaltation" "Omen of Dextral Necromancy" "Omen of Greater Exaltation" "Omen of Putrefaction" "Omen of Sinistral Crystallisation" "Omen of Sinistral Necromancy" "Orb of Annulment"
+    BaseType == "Idol of Thruldana" "Iron Rune" "Liquid Despair" "Liquid Disgust" "Liquid Paranoia" "Olroth's Crest of the Sun" "Olroth's Saga" "Omen of Catalysing Exaltation" "Omen of Dextral Exaltation" "Omen of Dextral Necromancy" "Omen of Putrefaction" "Omen of Sinistral Crystallisation"
     SetFontSize 45
     SetTextColor 255 255 255 255
     SetBorderColor 255 210 80 255
@@ -213,7 +244,7 @@ Show
 
 # 10 ex to Divine
 Show
-    BaseType == "Orb of Chance" "Perfect Chaos Orb" "Perfect Essence of Battle" "Perfect Exalted Orb" "Perfect Orb of Augmentation" "Perfect Regal Orb" "Preserved Collarbone" "Preserved Cranium" "Preserved Rib" "Primate Idol" "Rune of Reach" "Saqawal's Rune of the Sky"
+    BaseType == "Omen of Sinistral Necromancy" "Orb of Annulment" "Orb of Chance" "Perfect Essence of Battle" "Perfect Essence of Enhancement" "Perfect Essence of the Mind" "Perfect Orb of Augmentation" "Perfect Regal Orb" "Preserved Collarbone" "Preserved Cranium" "Preserved Rib" "Primate Idol"
     SetFontSize 45
     SetTextColor 255 255 255 255
     SetBorderColor 255 210 80 255
@@ -224,7 +255,18 @@ Show
 
 # 10 ex to Divine
 Show
-    BaseType == "Sione's Temper" "Soul Core of Jiquani" "Soul Core of Quipolatl" "Sovereign Alloy" "The Greatwolf's Rune of Claws" "Transcendent Alloy" "Uhtred's Saga" "Uruk's Smelting" "Vaal Armourer's Infuser" "Vaal Cultivation Orb" "Victorious Fate" "Void Flux"
+    BaseType == "Rune of Reach" "Saqawal's Rune of the Sky" "Sione's Temper" "Soul Core of Jiquani" "Soul Core of Quipolatl" "Sovereign Alloy" "Storm Rune" "The Greatwolf's Rune of Claws" "Transcendent Alloy" "Twilight Reliquary Key" "Uhtred's Saga" "Uruk's Smelting"
+    SetFontSize 45
+    SetTextColor 255 255 255 255
+    SetBorderColor 255 210 80 255
+    SetBackgroundColor 70 42 10 235
+    CustomAlertSound "sounds/b1.mp3" 150
+    PlayEffect Yellow
+    MinimapIcon 1 Yellow Circle
+
+# 10 ex to Divine
+Show
+    BaseType == "Vaal Armourer's Infuser" "Victorious Fate" "Void Flux" "Warding Rune of Nourishment"
     SetFontSize 45
     SetTextColor 255 255 255 255
     SetBorderColor 255 210 80 255
@@ -235,7 +277,17 @@ Show
 
 # 5 to 10 ex
 Show
-    BaseType == "Diluted Liquid Greed" "Fenumus' Rune of Draining" "Gemcutter's Prism" "Greater Essence of Haste" "Greater Essence of Ruin" "Greater Jeweller's Orb" "Liquid Envy" "Olroth's Crest of the Sun" "Olroth's Saga" "Twilight Reliquary Key"
+    BaseType == "Arakaali's Lust" "Bear Idol" "Boar Idol" "Essence of Command" "Essence of Grounding" "Essence of Ice" "Glacial Rune" "Gnawed Rib" "Greater Essence of Abrasion" "Greater Essence of Grounding" "Greater Essence of Insulation" "Greater Essence of Thawing"
+    SetFontSize 42
+    SetTextColor 255 245 210 255
+    SetBorderColor 220 170 90 255
+    SetBackgroundColor 48 34 12 225
+    CustomAlertSound "sounds/b1.mp3" 90
+    MinimapIcon 2 Yellow Circle
+
+# 5 to 10 ex
+Show
+    BaseType == "Greater Iron Rune" "Lesser Essence of Thawing" "Liquid Envy" "Omen of Greater Exaltation" "Perfect Essence of Command" "Perfect Essence of Ice" "Preserved Jawbone" "Snake Idol" "Tacati's Ire"
     SetFontSize 42
     SetTextColor 255 245 210 255
     SetBorderColor 220 170 90 255
@@ -245,7 +297,7 @@ Show
 
 # Resistance runes and repriced legacy alerts
 Show
-    BaseType == "Desert Rune" "Glacial Rune" "Greater Desert Rune" "Greater Glacial Rune" "Greater Storm Rune" "Omen of the Liege" "Perfect Essence of Enhancement" "Perfect Essence of Sorcery" "Preserved Jawbone" "Storm Rune" "Uhtred's Crest of the Chalice" "Vilenta's Propulsion"
+    BaseType == "Desert Rune" "Diluted Liquid Greed" "Gemcutter's Prism" "Greater Desert Rune" "Greater Glacial Rune" "Greater Jeweller's Orb" "Greater Storm Rune" "Omen of the Liege" "Perfect Essence of Sorcery" "Uhtred's Crest of the Chalice" "Vilenta's Propulsion"
     SetFontSize 38
     SetTextColor 255 245 210 255
     SetBorderColor 220 170 90 255
@@ -257,7 +309,7 @@ Show
 
 # GERSON: Show new 1.0 currency, augments and coins before price-based rules.
 Show
-    BaseType == "Crimson Iron" "Sanguine Iron" "Sovereign Iron" "Crimson Copper" "Scarlet Hide" "Incurable Hide" "Undying Hide" "Crimson Leather" "Vermilion Gold" "Auric Gold" "Eternal Gold" "Crimson Silver" "Raw Bloodstone" "Bloodvial of Komaki" "Bloodvial of Eldra" "Bloodvial of Rithva" "Bloodvial of Sevira" "Mark of Silas" "Legacy of Seske's Spoon" "Legacy of Ervig's Cane" "Legacy of Gatecrasher" "Soul Core of Vizoma" "Legacy of Horns of Brynden" "Legacy of Winter's Bite" "Legacy of Shiversting" "Legacy of Greentusk" "Legacy of Bluetongue" "Legacy of Redbeak" "Legacy of Aegis Aurora" "Legacy of The Fallen Formation" "Prospero's Coin"
+    BaseType == "Crimson Iron" "Sanguine Iron" "Sovereign Iron" "Sanguar Resin" "Scarlet Hide" "Incurable Hide" "Undying Hide" "Sanguar Thread" "Vermilion Gold" "Auric Gold" "Eternal Gold" "Sanguar Oil" "Raw Bloodstone" "Bloodvial of Komaki" "Bloodvial of Eldra" "Bloodvial of Rithva" "Bloodvial of Sevira" "Mark of Silas" "Legacy of Seske's Spoon" "Legacy of Ervig's Cane" "Legacy of Gatecrasher" "Soul Core of Vizoma" "Legacy of Horns of Brynden" "Legacy of Winter's Bite" "Legacy of Shiversting" "Legacy of Greentusk" "Legacy of Bluetongue" "Legacy of Redbeak" "Legacy of Aegis Aurora" "Legacy of The Fallen Formation" "Prospero's Coin"
     SetFontSize 38
     SetTextColor 255 245 210 255
     SetBorderColor 220 170 90 255

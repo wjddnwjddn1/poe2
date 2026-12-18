@@ -138,19 +138,40 @@ Show
     PlayEffect None
     MinimapIcon -1
 
-# GERSON: 1.0 community watchlist (not a confirmed market price tier).
-# Hiltless, Constricting Command, Oro's Sacrifice, Hand of Weeping Black, The Watcher in the Dark.
+# GERSON 1.0.0c | Scout Conquerors 2026-12-18 | shared unique bases
 Show
     Rarity Unique
-    BaseType == "Arced Blade" "Viper Cap" "Twilight Longsword" "Rattling Sceptre" "Rotwood Oar"
+    BaseType == "Rattling Sceptre" "Arced Blade"
+    SetFontSize 35
+    SetTextColor 175 96 37 255
+    SetBorderColor 130 78 40 200
+    SetBackgroundColor 0 0 0 210
+    DisableDropSound True
+    PlayAlertSound None
+    CustomAlertSound "None"
+    PlayEffect None
+    MinimapIcon -1
+
+Show
+    Rarity Unique
+    BaseType == "Rotwood Oar"
+    SetFontSize 42
+    SetTextColor 255 245 210 255
+    SetBorderColor 220 170 90 255
+    SetBackgroundColor 48 34 12 225
+    CustomAlertSound "sounds/b1.mp3" 90
+    MinimapIcon 2 Yellow Circle
+
+Show
+    Rarity Unique
+    BaseType == "Viper Cap" "Twilight Longsword"
     SetFontSize 45
     SetTextColor 255 255 255 255
-    SetBorderColor 255 0 0 255
-    SetBackgroundColor 80 0 0 255
-    PlayAlertSound 6 300
-    CustomAlertSound "sounds/u1.mp3" 300
-    PlayEffect Red
-    MinimapIcon 0 Red Star
+    SetBorderColor 255 210 80 255
+    SetBackgroundColor 70 42 10 235
+    CustomAlertSound "sounds/b1.mp3" 150
+    PlayEffect Yellow
+    MinimapIcon 1 Yellow Circle
 
 # GERSON: Hyrri's Ire uses Adorned Coat in the 1.0 item data.
 Show
@@ -158,139 +179,125 @@ Show
     BaseType == "Adorned Coat"
     SetFontSize 45
     SetTextColor 255 255 255 255
-    SetBorderColor 255 0 0 255
-    SetBackgroundColor 80 0 0 255
-    PlayAlertSound 6 300
-    CustomAlertSound "sounds/u1.mp3" 300
-    PlayEffect Red
-    MinimapIcon 0 Red Star
+    SetBorderColor 255 210 80 255
+    SetBackgroundColor 70 42 10 235
+    CustomAlertSound "sounds/b1.mp3" 150
+    PlayEffect Yellow
+    MinimapIcon 1 Yellow Circle
 
-# GERSON SCOUT 2026-12-15 | Conquerors of Wraeclast | 04:00 KST | Divine 149.74 ex
-# Direct exalted trades, 10+ units. Keep dedicated sounds, unique watchlists and unpriced items.
-# Strict: 5 ex | 76 priced bases | legacy hide pool + resistance runes and priced tiers.
+# GERSON SCOUT 2026-12-18 | Conquerors of Wraeclast | 23:27 KST | Divine 274.50 ex
+# PoE2Scout conquerors CurrentPrice in exalted orbs.
+# Strict: 5 ex | 55 priced bases | legacy hide pool + resistance runes and priced tiers.
 Hide
     StackSize <= 1
-    BaseType == "Arakaali's Lust" "Bear Idol" "Diluted Liquid Guilt" "Essence of Command" "Essence of Grounding" "Essence of Haste" "Essence of Ice" "Essence of Thawing" "Fenumus' Rune of Agony" "Greater Adept Rune" "Greater Essence of Abrasion" "Greater Essence of Grounding"
+    BaseType == "Armourer's Scrap" "Bhatair's Vengeance" "Desert Rune" "Diluted Liquid Greed" "Essence of Thawing" "Gemcutter's Prism" "Glassblower's Bauble" "Greater Adept Rune" "Greater Body Rune" "Greater Essence of Command" "Greater Essence of Ice" "Greater Essence of Seeking"
     SetFontSize 18
     SetBackgroundColor 20 20 0 0
 
 Hide
     StackSize <= 1
-    BaseType == "Greater Essence of Insulation" "Greater Essence of Thawing" "Greater Resolve Rune" "Omen of the Liege" "Perfect Essence of Command" "Perfect Essence of Enhancement" "Perfect Essence of Ice" "Perfect Essence of Sorcery" "Perfect Essence of the Mind" "Preserved Jawbone" "Snake Idol" "Storm Rune"
-    SetFontSize 18
-    SetBackgroundColor 20 20 0 0
-
-Hide
-    StackSize <= 1
-    BaseType == "Uhtred's Crest of the Chalice" "Vilenta's Propulsion" "Warding Rune of Nourishment"
+    BaseType == "Greater Essence of Sorcery" "Greater Jeweller's Orb" "Greater Rebirth Rune" "Greater Regal Orb" "Greater Resolve Rune" "Lady Hestra's Rune of Winter" "Omen of the Liege" "Perfect Essence of Sorcery" "Uhtred's Crest of the Chalice" "Vilenta's Propulsion"
     SetFontSize 18
     SetBackgroundColor 20 20 0 0
 
 Hide
     StackSize <= 2
-    BaseType == "Armourer's Scrap" "Bhatair's Vengeance" "Boar Idol" "Chance Shard" "Glacial Rune" "Glassblower's Bauble" "Gnawed Rib" "Greater Desert Rune" "Greater Essence of Command" "Greater Essence of Seeking" "Greater Glacial Rune" "Greater Regal Orb"
-    SetFontSize 18
-    SetBackgroundColor 20 20 0 0
-
-Hide
-    StackSize <= 2
-    BaseType == "Greater Storm Rune" "Lady Hestra's Rune of Winter" "Tacati's Ire" "Thane Myrk's Rune of Summer"
+    BaseType == "Blacksmith's Whetstone" "Diluted Liquid Guilt" "Greater Essence of Alacrity" "Greater Essence of Electricity" "Greater Essence of the Infinite" "Greater Mind Rune" "Thane Myrk's Rune of Summer"
     SetFontSize 18
     SetBackgroundColor 20 20 0 0
 
 Hide
     StackSize <= 3
-    BaseType == "Desert Rune" "Diluted Liquid Ire" "Exceptional Verisium" "Greater Body Rune" "Greater Essence of Enhancement" "Greater Orb of Transmutation"
+    BaseType == "Arcanist's Etcher" "Diluted Liquid Ire" "Greater Desert Rune" "Greater Essence of Enhancement" "Greater Glacial Rune" "Greater Inspiration Rune" "Greater Orb of Transmutation" "Greater Storm Rune" "Lesser Desert Rune" "Omen of Gambling"
     SetFontSize 18
     SetBackgroundColor 20 20 0 0
 
 Hide
     StackSize <= 4
-    BaseType == "Blacksmith's Whetstone" "Greater Essence of Alacrity" "Greater Rebirth Rune" "Lesser Essence of Thawing"
+    BaseType == "Chance Shard" "Exceptional Verisium" "Greater Essence of the Body" "Lesser Essence of Sorcery"
     SetFontSize 18
     SetBackgroundColor 20 20 0 0
 
 Hide
     StackSize <= 5
-    BaseType == "Greater Essence of Ice" "Greater Inspiration Rune" "Lesser Essence of Sorcery" "Omen of Gambling"
+    BaseType == "Lesser Essence of Insulation" "Vorana's Crest of the Scythe"
     SetFontSize 18
     SetBackgroundColor 20 20 0 0
 
 Hide
     StackSize <= 6
-    BaseType == "Greater Essence of Electricity" "Greater Essence of Flames" "Greater Essence of Sorcery" "Greater Essence of the Body" "Greater Essence of the Infinite" "Vorana's Crest of the Scythe"
-    SetFontSize 18
-    SetBackgroundColor 20 20 0 0
-
-Hide
-    StackSize <= 7
-    BaseType == "Greater Mind Rune" "Medved's Crest of the Circle"
-    SetFontSize 18
-    SetBackgroundColor 20 20 0 0
-
-Hide
-    StackSize <= 9
-    BaseType == "Arcanist's Etcher"
-    SetFontSize 18
-    SetBackgroundColor 20 20 0 0
-
-Hide
-    StackSize <= 10
-    BaseType == "Lesser Desert Rune"
-    SetFontSize 18
-    SetBackgroundColor 20 20 0 0
-
-Hide
-    StackSize <= 12
     BaseType == "Greater Orb of Augmentation"
     SetFontSize 18
     SetBackgroundColor 20 20 0 0
 
 Hide
+    StackSize <= 7
+    BaseType == "Greater Essence of Flames"
+    SetFontSize 18
+    SetBackgroundColor 20 20 0 0
+
+Hide
+    StackSize <= 8
+    BaseType == "Medved's Crest of the Circle"
+    SetFontSize 18
+    SetBackgroundColor 20 20 0 0
+
+Hide
     StackSize <= 13
-    BaseType == "Lesser Essence of Insulation"
+    BaseType == "Orb of Transmutation"
     SetFontSize 18
     SetBackgroundColor 20 20 0 0
 
 Hide
-    StackSize <= 18
-    BaseType == "Greater Essence of the Mind"
-    SetFontSize 18
-    SetBackgroundColor 20 20 0 0
-
-Hide
-    StackSize <= 23
+    StackSize <= 14
     BaseType == "Breach Splinter"
     SetFontSize 18
     SetBackgroundColor 20 20 0 0
 
 Hide
-    StackSize <= 32
+    StackSize <= 16
+    BaseType == "Orb of Augmentation"
+    SetFontSize 18
+    SetBackgroundColor 20 20 0 0
+
+Hide
+    StackSize <= 22
     BaseType == "Lesser Jeweller's Orb"
     SetFontSize 18
     SetBackgroundColor 20 20 0 0
 
 Hide
-    StackSize <= 60
-    BaseType == "Orb of Augmentation" "Orb of Transmutation"
+    StackSize <= 23
+    BaseType == "Greater Essence of the Mind"
     SetFontSize 18
     SetBackgroundColor 20 20 0 0
 
 Hide
-    StackSize <= 455
+    StackSize <= 139
     BaseType == "Verisium"
     SetFontSize 18
     SetBackgroundColor 20 20 0 0
 
 Hide
-    StackSize <= 688
+    StackSize <= 309
     BaseType == "Scroll of Wisdom"
     SetFontSize 18
     SetBackgroundColor 20 20 0 0
 
 # Divine+
 Show
-    BaseType == "Ancient Jawbone" "Concentrated Liquid Fear" "Doedre's Undoing" "Idol of Ralakesh" "Kulemak's Invitation" "Omen of Abyssal Echoes" "Omen of Light" "Soul Core of Azcapa"
+    BaseType == "Ancient Jawbone" "Ancient Rib" "Astrid's Creativity" "Idol of Eeshta" "Idol of Ralakesh" "Idol of Sirrius" "Kulemak's Invitation" "Medved's Felling" "Omen of Abyssal Echoes" "Omen of Light" "Perfect Chaos Orb" "Perfect Exalted Orb"
+    SetFontSize 45
+    SetTextColor 255 255 255 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 80 0 0 255
+    CustomAlertSound "sounds/u1.mp3" 300
+    PlayEffect Red
+    MinimapIcon 0 Red Circle
+
+# Divine+
+Show
+    BaseType == "Soul Core of Azcapa" "Vaal Cultivation Orb"
     SetFontSize 45
     SetTextColor 255 255 255 255
     SetBorderColor 255 0 0 255
@@ -301,7 +308,7 @@ Show
 
 # 10 ex to Divine
 Show
-    BaseType == "Ancient Rib" "Astrid's Creativity" "Blazing Flux" "Celestial Alloy" "Chilling Flux" "Countess Seske's Rune of Archery" "Cowardly Fate" "Crackling Flux" "Crystallised Corruption" "Deadly Fate" "Dominus' Grasp" "Essence of Abrasion"
+    BaseType == "Blazing Flux" "Celestial Alloy" "Chilling Flux" "Concentrated Liquid Fear" "Countess Seske's Rune of Archery" "Cowardly Fate" "Crackling Flux" "Crystallised Corruption" "Deadly Fate" "Doedre's Undoing" "Dominus' Grasp" "Essence of Abrasion"
     SetFontSize 45
     SetTextColor 255 255 255 255
     SetBorderColor 255 210 80 255
@@ -312,7 +319,7 @@ Show
 
 # 10 ex to Divine
 Show
-    BaseType == "Farrul's Rune of the Chase" "Greater Chaos Orb" "Greater Essence of Opulence" "Greater Exalted Orb" "Greater Iron Rune" "Hedgewitch Assandra's Rune of Wisdom" "Idol of Eeshta" "Idol of Egrin" "Idol of Maxarius" "Idol of Sirrius" "Idol of Thruldana" "Iron Rune"
+    BaseType == "Essence of Haste" "Farrul's Rune of the Chase" "Fenumus' Rune of Agony" "Fenumus' Rune of Draining" "Greater Chaos Orb" "Greater Essence of Haste" "Greater Essence of Opulence" "Greater Essence of Ruin" "Greater Exalted Orb" "Hedgewitch Assandra's Rune of Wisdom" "Idol of Egrin" "Idol of Maxarius"
     SetFontSize 45
     SetTextColor 255 255 255 255
     SetBorderColor 255 210 80 255
@@ -323,7 +330,7 @@ Show
 
 # 10 ex to Divine
 Show
-    BaseType == "Liquid Despair" "Liquid Disgust" "Liquid Paranoia" "Medved's Felling" "Omen of Catalysing Exaltation" "Omen of Dextral Exaltation" "Omen of Dextral Necromancy" "Omen of Greater Exaltation" "Omen of Putrefaction" "Omen of Sinistral Crystallisation" "Omen of Sinistral Necromancy" "Orb of Annulment"
+    BaseType == "Idol of Thruldana" "Iron Rune" "Liquid Despair" "Liquid Disgust" "Liquid Paranoia" "Olroth's Crest of the Sun" "Olroth's Saga" "Omen of Catalysing Exaltation" "Omen of Dextral Exaltation" "Omen of Dextral Necromancy" "Omen of Putrefaction" "Omen of Sinistral Crystallisation"
     SetFontSize 45
     SetTextColor 255 255 255 255
     SetBorderColor 255 210 80 255
@@ -334,7 +341,7 @@ Show
 
 # 10 ex to Divine
 Show
-    BaseType == "Orb of Chance" "Perfect Chaos Orb" "Perfect Essence of Battle" "Perfect Exalted Orb" "Perfect Orb of Augmentation" "Perfect Regal Orb" "Preserved Collarbone" "Preserved Cranium" "Preserved Rib" "Primate Idol" "Rune of Reach" "Saqawal's Rune of the Sky"
+    BaseType == "Omen of Sinistral Necromancy" "Orb of Annulment" "Orb of Chance" "Perfect Essence of Battle" "Perfect Essence of Enhancement" "Perfect Essence of the Mind" "Perfect Orb of Augmentation" "Perfect Regal Orb" "Preserved Collarbone" "Preserved Cranium" "Preserved Rib" "Primate Idol"
     SetFontSize 45
     SetTextColor 255 255 255 255
     SetBorderColor 255 210 80 255
@@ -345,7 +352,18 @@ Show
 
 # 10 ex to Divine
 Show
-    BaseType == "Sione's Temper" "Soul Core of Jiquani" "Soul Core of Quipolatl" "Sovereign Alloy" "The Greatwolf's Rune of Claws" "Transcendent Alloy" "Uhtred's Saga" "Uruk's Smelting" "Vaal Armourer's Infuser" "Vaal Cultivation Orb" "Victorious Fate" "Void Flux"
+    BaseType == "Rune of Reach" "Saqawal's Rune of the Sky" "Sione's Temper" "Soul Core of Jiquani" "Soul Core of Quipolatl" "Sovereign Alloy" "Storm Rune" "The Greatwolf's Rune of Claws" "Transcendent Alloy" "Twilight Reliquary Key" "Uhtred's Saga" "Uruk's Smelting"
+    SetFontSize 45
+    SetTextColor 255 255 255 255
+    SetBorderColor 255 210 80 255
+    SetBackgroundColor 70 42 10 235
+    CustomAlertSound "sounds/b1.mp3" 150
+    PlayEffect Yellow
+    MinimapIcon 1 Yellow Circle
+
+# 10 ex to Divine
+Show
+    BaseType == "Vaal Armourer's Infuser" "Victorious Fate" "Void Flux" "Warding Rune of Nourishment"
     SetFontSize 45
     SetTextColor 255 255 255 255
     SetBorderColor 255 210 80 255
@@ -356,7 +374,17 @@ Show
 
 # 5 to 10 ex
 Show
-    BaseType == "Diluted Liquid Greed" "Fenumus' Rune of Draining" "Gemcutter's Prism" "Greater Essence of Haste" "Greater Essence of Ruin" "Greater Jeweller's Orb" "Liquid Envy" "Olroth's Crest of the Sun" "Olroth's Saga" "Twilight Reliquary Key"
+    BaseType == "Arakaali's Lust" "Bear Idol" "Boar Idol" "Essence of Command" "Essence of Grounding" "Essence of Ice" "Glacial Rune" "Gnawed Rib" "Greater Essence of Abrasion" "Greater Essence of Grounding" "Greater Essence of Insulation" "Greater Essence of Thawing"
+    SetFontSize 42
+    SetTextColor 255 245 210 255
+    SetBorderColor 220 170 90 255
+    SetBackgroundColor 48 34 12 225
+    CustomAlertSound "sounds/b1.mp3" 90
+    MinimapIcon 2 Yellow Circle
+
+# 5 to 10 ex
+Show
+    BaseType == "Greater Iron Rune" "Lesser Essence of Thawing" "Liquid Envy" "Omen of Greater Exaltation" "Perfect Essence of Command" "Perfect Essence of Ice" "Preserved Jawbone" "Snake Idol" "Tacati's Ire"
     SetFontSize 42
     SetTextColor 255 245 210 255
     SetBorderColor 220 170 90 255
@@ -366,7 +394,7 @@ Show
 
 # Resistance runes and repriced legacy alerts
 Show
-    BaseType == "Desert Rune" "Glacial Rune" "Greater Desert Rune" "Greater Glacial Rune" "Greater Storm Rune" "Omen of the Liege" "Perfect Essence of Enhancement" "Perfect Essence of Sorcery" "Preserved Jawbone" "Storm Rune" "Uhtred's Crest of the Chalice" "Vilenta's Propulsion"
+    BaseType == "Desert Rune" "Diluted Liquid Greed" "Gemcutter's Prism" "Greater Desert Rune" "Greater Glacial Rune" "Greater Jeweller's Orb" "Greater Storm Rune" "Omen of the Liege" "Perfect Essence of Sorcery" "Uhtred's Crest of the Chalice" "Vilenta's Propulsion"
     SetFontSize 38
     SetTextColor 255 245 210 255
     SetBorderColor 220 170 90 255
@@ -376,7 +404,7 @@ Show
 
 # Stacks now worth the cutoff must not fall through to another Hide.
 Show
-    BaseType == "Arakaali's Lust" "Arcanist's Etcher" "Armourer's Scrap" "Bear Idol" "Bhatair's Vengeance" "Blacksmith's Whetstone" "Boar Idol" "Breach Splinter" "Chance Shard" "Diluted Liquid Guilt" "Diluted Liquid Ire" "Essence of Command"
+    BaseType == "Arcanist's Etcher" "Armourer's Scrap" "Bhatair's Vengeance" "Blacksmith's Whetstone" "Breach Splinter" "Chance Shard" "Diluted Liquid Guilt" "Diluted Liquid Ire" "Essence of Thawing" "Exceptional Verisium" "Glassblower's Bauble" "Greater Adept Rune"
     SetFontSize 38
     SetTextColor 255 245 210 255
     SetBorderColor 220 170 90 255
@@ -385,7 +413,7 @@ Show
 
 # Stacks now worth the cutoff must not fall through to another Hide.
 Show
-    BaseType == "Essence of Grounding" "Essence of Haste" "Essence of Ice" "Essence of Thawing" "Exceptional Verisium" "Fenumus' Rune of Agony" "Glassblower's Bauble" "Gnawed Rib" "Greater Adept Rune" "Greater Body Rune" "Greater Essence of Abrasion" "Greater Essence of Alacrity"
+    BaseType == "Greater Body Rune" "Greater Essence of Alacrity" "Greater Essence of Command" "Greater Essence of Electricity" "Greater Essence of Enhancement" "Greater Essence of Flames" "Greater Essence of Ice" "Greater Essence of Seeking" "Greater Essence of Sorcery" "Greater Essence of the Body" "Greater Essence of the Infinite" "Greater Essence of the Mind"
     SetFontSize 38
     SetTextColor 255 245 210 255
     SetBorderColor 220 170 90 255
@@ -394,7 +422,7 @@ Show
 
 # Stacks now worth the cutoff must not fall through to another Hide.
 Show
-    BaseType == "Greater Essence of Command" "Greater Essence of Electricity" "Greater Essence of Enhancement" "Greater Essence of Flames" "Greater Essence of Grounding" "Greater Essence of Ice" "Greater Essence of Insulation" "Greater Essence of Seeking" "Greater Essence of Sorcery" "Greater Essence of Thawing" "Greater Essence of the Body" "Greater Essence of the Infinite"
+    BaseType == "Greater Inspiration Rune" "Greater Mind Rune" "Greater Orb of Augmentation" "Greater Orb of Transmutation" "Greater Rebirth Rune" "Greater Regal Orb" "Greater Resolve Rune" "Lady Hestra's Rune of Winter" "Lesser Desert Rune" "Lesser Essence of Insulation" "Lesser Essence of Sorcery" "Lesser Jeweller's Orb"
     SetFontSize 38
     SetTextColor 255 245 210 255
     SetBorderColor 220 170 90 255
@@ -403,25 +431,7 @@ Show
 
 # Stacks now worth the cutoff must not fall through to another Hide.
 Show
-    BaseType == "Greater Essence of the Mind" "Greater Inspiration Rune" "Greater Mind Rune" "Greater Orb of Augmentation" "Greater Orb of Transmutation" "Greater Rebirth Rune" "Greater Regal Orb" "Greater Resolve Rune" "Lady Hestra's Rune of Winter" "Lesser Desert Rune" "Lesser Essence of Insulation" "Lesser Essence of Sorcery"
-    SetFontSize 38
-    SetTextColor 255 245 210 255
-    SetBorderColor 220 170 90 255
-    SetBackgroundColor 48 34 12 225
-    DisableDropSound True
-
-# Stacks now worth the cutoff must not fall through to another Hide.
-Show
-    BaseType == "Lesser Essence of Thawing" "Lesser Jeweller's Orb" "Medved's Crest of the Circle" "Omen of Gambling" "Orb of Augmentation" "Orb of Transmutation" "Perfect Essence of Command" "Perfect Essence of Ice" "Perfect Essence of the Mind" "Scroll of Wisdom" "Snake Idol" "Tacati's Ire"
-    SetFontSize 38
-    SetTextColor 255 245 210 255
-    SetBorderColor 220 170 90 255
-    SetBackgroundColor 48 34 12 225
-    DisableDropSound True
-
-# Stacks now worth the cutoff must not fall through to another Hide.
-Show
-    BaseType == "Thane Myrk's Rune of Summer" "Verisium" "Vorana's Crest of the Scythe" "Warding Rune of Nourishment"
+    BaseType == "Medved's Crest of the Circle" "Omen of Gambling" "Orb of Augmentation" "Orb of Transmutation" "Scroll of Wisdom" "Thane Myrk's Rune of Summer" "Verisium" "Vorana's Crest of the Scythe"
     SetFontSize 38
     SetTextColor 255 245 210 255
     SetBorderColor 220 170 90 255
@@ -432,7 +442,7 @@ Show
 
 # GERSON: Show new 1.0 currency, augments and coins before price-based rules.
 Show
-    BaseType == "Crimson Iron" "Sanguine Iron" "Sovereign Iron" "Crimson Copper" "Scarlet Hide" "Incurable Hide" "Undying Hide" "Crimson Leather" "Vermilion Gold" "Auric Gold" "Eternal Gold" "Crimson Silver" "Raw Bloodstone" "Bloodvial of Komaki" "Bloodvial of Eldra" "Bloodvial of Rithva" "Bloodvial of Sevira" "Mark of Silas" "Legacy of Seske's Spoon" "Legacy of Ervig's Cane" "Legacy of Gatecrasher" "Soul Core of Vizoma" "Legacy of Horns of Brynden" "Legacy of Winter's Bite" "Legacy of Shiversting" "Legacy of Greentusk" "Legacy of Bluetongue" "Legacy of Redbeak" "Legacy of Aegis Aurora" "Legacy of The Fallen Formation" "Prospero's Coin"
+    BaseType == "Crimson Iron" "Sanguine Iron" "Sovereign Iron" "Sanguar Resin" "Scarlet Hide" "Incurable Hide" "Undying Hide" "Sanguar Thread" "Vermilion Gold" "Auric Gold" "Eternal Gold" "Sanguar Oil" "Raw Bloodstone" "Bloodvial of Komaki" "Bloodvial of Eldra" "Bloodvial of Rithva" "Bloodvial of Sevira" "Mark of Silas" "Legacy of Seske's Spoon" "Legacy of Ervig's Cane" "Legacy of Gatecrasher" "Soul Core of Vizoma" "Legacy of Horns of Brynden" "Legacy of Winter's Bite" "Legacy of Shiversting" "Legacy of Greentusk" "Legacy of Bluetongue" "Legacy of Redbeak" "Legacy of Aegis Aurora" "Legacy of The Fallen Formation" "Prospero's Coin"
     SetFontSize 38
     SetTextColor 255 245 210 255
     SetBorderColor 220 170 90 255
